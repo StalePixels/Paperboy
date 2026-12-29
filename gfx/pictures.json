@@ -1,0 +1,68 @@
+{
+ "regions": [
+  {"name": "street", "page": 48, "first": "0x4000", "pieces": [{"file": 1, "offset": 1809, "length": 48616}, {"file": 1, "offset": 50429, "length": 536}]}
+ ],
+ "groups": [
+  {"name": "street", "region": "street", "page": 54, "pages": 7, "pictures": ["street", "course", "rider", "things", "marks", "over", "paper"]}
+ ],
+ "sets": [
+  {"name": "street", "first": 0, "count": 256},
+  {"name": "sprites", "first": 0, "count": 256},
+  {"name": "title", "first": 0, "count": 256}
+ ],
+ "pictures": [
+  {"id": "course/cells", "region": "street", "address": "0x5B1E", "kind": "font", "width_bytes": 1, "height": 8, "count": 128, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "rider/right", "region": "street", "address": "0x6850", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "rider/straight", "region": "street", "address": "0x68E0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "rider/left", "region": "street", "address": "0x6970", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "rider/right2", "region": "street", "address": "0x6A00", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "rider/straight2", "region": "street", "address": "0x6A90", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "rider/left2", "region": "street", "address": "0x6B20", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "rider/fallen", "region": "street", "address": "0x6BB0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/skater", "region": "street", "address": "0x6C40", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/skater_down", "region": "street", "address": "0x6CD0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/kart", "region": "street", "address": "0x6D60", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/kart_down", "region": "street", "address": "0x6DF0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/man1", "region": "street", "address": "0x6E80", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/man2", "region": "street", "address": "0x6F10", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/man_down", "region": "street", "address": "0x6FA0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/tyre1", "region": "street", "address": "0x7030", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/tyre2", "region": "street", "address": "0x70C0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/tyre3", "region": "street", "address": "0x7150", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/biker1", "region": "street", "address": "0x71E0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/biker2", "region": "street", "address": "0x7270", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/biker_down", "region": "street", "address": "0x7300", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/mower1", "region": "street", "address": "0x7540", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/mower2", "region": "street", "address": "0x75D0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/car_back", "region": "street", "address": "0x7660", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/car_nose", "region": "street", "address": "0x76F0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/front_car", "region": "street", "address": "0x7780", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/front_roof", "region": "street", "address": "0x7810", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/cat1", "region": "street", "address": "0x78A0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/cat2", "region": "street", "address": "0x7930", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/papers", "region": "street", "address": "0x79C0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/bomb", "region": "street", "address": "0x7A50", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "things/boom", "region": "street", "address": "0x7AE0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "marks/coin", "region": "street", "address": "0x7B70", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "marks/zap", "region": "street", "address": "0x7C00", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "marks/star", "region": "street", "address": "0x7C90", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "marks/ouch", "region": "street", "address": "0x7D20", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "marks/splosh", "region": "street", "address": "0x7DB0", "kind": "bitmap", "width_bytes": 3, "height": 24, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "street/a", "region": "street", "address": "0xF600", "kind": "font", "width_bytes": 1, "height": 8, "count": 128, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "street/b", "region": "street", "address": "0xFA00", "kind": "font", "width_bytes": 1, "height": 8, "count": 128, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/can_left", "region": "street", "address": "0xFBE0", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/can_right", "region": "street", "address": "0xFBF0", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/flat", "region": "street", "address": "0xFC00", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/dent_left", "region": "street", "address": "0xFC18", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/dent_right", "region": "street", "address": "0xFC28", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/bath", "region": "street", "address": "0xFC38", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "over/glass", "region": "street", "address": "0xFD38", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["street"]},
+  {"id": "paper/turn0", "region": "street", "address": "0xE9B2", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "paper/turn1", "region": "street", "address": "0xE9C2", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "paper/turn2", "region": "street", "address": "0xE9D2", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["sprites"]},
+  {"id": "paper/turn3", "region": "street", "address": "0xE9E2", "kind": "bitmap", "width_bytes": 1, "height": 8, "rows": "bottom-up", "sets": ["sprites"]}
+ ],
+ "data": [
+  {"id": "letters", "region": "street", "address": "0xED01", "length": 1216}
+ ]
+}
