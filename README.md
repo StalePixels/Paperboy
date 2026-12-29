@@ -4,9 +4,19 @@ Paperboy, Elite, 1986, on the ZX Spectrum Next. This is an enhancer: an engine t
 
 Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
+You need the original game as `PAPERBOY.TAP`. The program reads its map, pictures, texts and tunes from that file, and has none of them itself.
+
 <img src="docs/screenshots/title.png" width="256" height="192" alt="The title: the front page of The Daily Sun, with the paperboy"> <img src="docs/screenshots/street.png" width="256" height="192" alt="The paperboy throws at a house, and a cat runs over the lawn"> <img src="docs/screenshots/course.png" width="256" height="192" alt="The training course, with targets, ramps and the water">
 
-You need the original game as `PAPERBOY.TAP`. The program reads its map, pictures, texts and tunes from that file, and has none of them itself.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Paperboy Enhancer](https://spun.nextbestnetwork.com/catalogue/80jv9g). On a Next with SPUN:
+
+```
+.spun get 80jv9g
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/80jv9g/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/paperboy](https://www.stalepixels.com/dev/spooge/paperboy/).
 
 ## Play
 
@@ -48,7 +58,6 @@ The build does not need the original. The tools for the pictures and the tests d
 - [docs/map.md](docs/map.md): where everything is in the original, and its rules.
 - [gfx/README.md](gfx/README.md): the pictures and their masks.
 - [test/README.md](test/README.md): the tests.
-
 
 ## Licence
 
